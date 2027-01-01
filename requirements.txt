@@ -1,0 +1,7 @@
+# Core pipeline (separation/conversion models are optional extras, see README)
+numpy>=1.24
+# Separation (choose one):
+#   pip install 'audio-separator[gpu]'   # BS-RoFormer, best vocals
+#   pip install demucs                   # HTDemucs fallback
+# Voice conversion:
+#   git clone https://github.com/Plachtaa/seed-vc && pip install -r seed-vc/requirements.txt
